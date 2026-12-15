@@ -43,6 +43,16 @@ export const business = {
    * ASCI expects "No.1 / best" claims to be substantiated; keep it out of structured data.
    */
   claim: "No.1",
+  /**
+   * Official social profiles (links confirmed from the owner's accounts, 15-Dec-2026). Shown as icons in
+   * the footer and listed in the Organization schema's sameAs. When a custom Facebook username or LinkedIn
+   * public URL is set, change the url here, in this one place.
+   */
+  social: [
+    { key: "facebook", label: "Facebook", url: "https://www.facebook.com/profile.php?id=100089536810996" },
+    { key: "instagram", label: "Instagram", url: "https://www.instagram.com/quantumsystemsch/" },
+    { key: "linkedin", label: "LinkedIn", url: "https://www.linkedin.com/company/147137943/" },
+  ],
   developer: { name: "Speedolive", url: "https://speedolive.in" },
 } as const;
 

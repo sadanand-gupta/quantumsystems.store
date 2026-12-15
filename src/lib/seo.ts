@@ -58,6 +58,7 @@ const openingHours = (b: Branch) => [
 ];
 
 const gbpProfiles = () => publishedBranches.map((b) => b.gbpUrl).filter((u): u is string => !!u);
+const orgProfiles = () => [...gbpProfiles(), ...business.social.map((s) => s.url)];
 
 /** WebSite node: tells Google the site name to show in results. */
 export function websiteLd() {
@@ -85,9 +86,9 @@ export function organizationLd() {
     description: business.description,
     foundingDate: business.founded,
     // Only profiles of this site's business: the branches' Google Business Profiles
-    // (social / directory profiles can be added here once they exist). The old
-    // website is not listed: quantumsystems.store is the only site in use.
-    ...(gbpProfiles().length ? { sameAs: gbpProfiles() } : {}),
+    // and the official social pages (business.social). The old website is not
+    // listed: quantumsystems.store is the only site in use.
+    ...(orgProfiles().length ? { sameAs: orgProfiles() } : {}),
     contactPoint: [
       { "@type": "ContactPoint", telephone: business.phones.primary.tel, contactType: "customer service", areaServed: "IN", availableLanguage: ["en"] },
     ],

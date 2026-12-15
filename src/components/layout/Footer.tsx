@@ -7,7 +7,7 @@ import { services } from "@/data/services";
 import { serviceAreas } from "@/data/areas";
 import { brands } from "@/data/brands";
 import { ContactLink } from "@/components/ui/ContactLink";
-import { WhatsAppIcon } from "@/components/ui/icons";
+import { FacebookIcon, InstagramIcon, LinkedInIcon, WhatsAppIcon } from "@/components/ui/icons";
 import { telLink, whatsappLink } from "@/lib/whatsapp";
 
 const FOOTER_SERVICES = [
@@ -29,6 +29,14 @@ const company = [
   { href: "/locations", label: "Our Locations" },
   { href: "/contact", label: "Contact" },
 ];
+
+const SOCIAL_ICONS = { facebook: FacebookIcon, instagram: InstagramIcon, linkedin: LinkedInIcon } as const;
+// Each network in its own colour, so the icons stand out on the dark footer.
+const SOCIAL_BG = {
+  facebook: "bg-[#1877F2]",
+  instagram: "bg-[linear-gradient(45deg,#f9a825_0%,#e1306c_50%,#833ab4_100%)]",
+  linkedin: "bg-[#0A66C2]",
+} as const;
 
 const heading = "text-xs font-bold uppercase tracking-[0.14em] text-white";
 const link = "text-[0.92rem] text-white/65 transition-colors hover:text-white";
@@ -56,6 +64,26 @@ export function Footer() {
             <p className="mt-4 inline-flex items-center gap-2 text-sm text-white/60">
               <Clock className="h-4 w-4 text-leaf" aria-hidden /> Open Monday to Saturday · Online enquiries 24/7
             </p>
+            <p className="mt-6 text-xs font-bold uppercase tracking-[0.14em] text-white">Follow us</p>
+            <ul aria-label="Social media" className="mt-3 flex items-center gap-3">
+              {business.social.map((s) => {
+                const Icon = SOCIAL_ICONS[s.key];
+                return (
+                  <li key={s.key}>
+                    <a
+                      href={s.url}
+                      target="_blank"
+                      rel="noopener noreferrer me"
+                      aria-label={`${business.name} on ${s.label}`}
+                      title={s.label}
+                      className={`grid h-11 w-11 place-items-center rounded-full text-white shadow-lg ring-2 ring-white/25 transition hover:-translate-y-0.5 hover:ring-white/70 ${SOCIAL_BG[s.key]}`}
+                    >
+                      <Icon className="h-5 w-5" />
+                    </a>
+                  </li>
+                );
+              })}
+            </ul>
           </div>
           <div className="grid grid-cols-3 gap-2.5 sm:gap-3">
             <ContactLink kind="call" href={telLink()} label="Call (footer)" className="flex flex-col items-center gap-1.5 rounded-2xl border border-white/10 bg-white/[0.05] px-2 py-4 text-center text-sm font-semibold text-white transition-colors hover:border-brand/50 hover:bg-white/[0.08]">
@@ -150,8 +178,14 @@ export function Footer() {
             <li><Link href="/privacy-policy" className="hover:text-white">Privacy Policy</Link></li>
             <li><Link href="/terms" className="hover:text-white">Terms &amp; Conditions</Link></li>
             <li>
-              Website by{" "}
-              <a href={business.developer.url} target="_blank" rel="noopener" className="font-semibold text-white/70 hover:text-white">{business.developer.name}</a>
+              <a
+                href={business.developer.url}
+                target="_blank"
+                rel="noopener"
+                className="inline-flex items-center gap-1.5 rounded-full border border-brand/60 bg-brand/15 px-4 py-1.5 text-[0.82rem] font-semibold text-white transition-colors hover:bg-brand hover:text-white"
+              >
+                Website by <span className="font-extrabold">{business.developer.name}</span>
+              </a>
             </li>
           </ul>
         </div>

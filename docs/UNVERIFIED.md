@@ -32,3 +32,9 @@ Common searches we can't answer yet. Ask the client before adding them to FAQs:
 - Do we buy old laptops or offer exchange? ("sell old laptop", "laptop exchange offer")
 - Rentals: minimum rental period, deposit / ID needed, delivery areas and charges, rental to individual students.
 - Refurbished laptops: standard warranty period (currently "terms depend on the laptop").
+
+## Social profiles (added 15-Dec-2026, see docs/SOCIAL-PROFILES.md)
+- Does the shop already have a Facebook page, Instagram account, LinkedIn page or YouTube channel? None is linked from the site or the Google profiles.
+- Handles `quantumsystems.chennai` / `quantumsystemschennai`: availability not checked.
+- Headcount for the LinkedIn company size (assumed 2–10).
+- Who posts, and how often.
