@@ -71,6 +71,19 @@ export default async function ServicePage({ params }: Props) {
               Call or WhatsApp us with your device model and the problem, or walk in at our <Link href="/locations/ashok-nagar">Ashok Nagar</Link> or{" "}
               <Link href="/locations/pattabiram">Pattabiram</Link> shop. We inspect the device, explain the fault and give you an estimate, and work starts only after you approve it.
             </p>
+            {s.guides?.map((g) => (
+              <div key={g.title}>
+                <h2>{g.title}</h2>
+                {g.paragraphs.map((p) => <p key={p}>{p}</p>)}
+              </div>
+            ))}
+            {s.guides && (
+              <p>
+                Compare with our <Link href="/refurbished-laptops">second-hand, refurbished and new laptops</Link>, or see how{" "}
+                <Link href="/services/chip-level-motherboard-repair">chip-level motherboard repair</Link> and an{" "}
+                <Link href="/services/laptop-ssd-ram-upgrade">SSD and RAM upgrade</Link> work.
+              </p>
+            )}
           </div>
           <aside className="space-y-6 lg:sticky lg:top-24 lg:self-start">
             <div className="card overflow-hidden">

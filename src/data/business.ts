@@ -44,6 +44,18 @@ export const business = {
    */
   claim: "No.1",
   /**
+   * Founder and owner (from his LinkedIn profile, shared by the client 18-Dec-2026: "Founder at Quantum
+   * Systems"). Shown on /about, in the Organization schema's `founder` and in llms.txt, so searches and AI
+   * assistants can answer "who owns / who founded Quantum Systems". The 20 years since 2006 is his career.
+   */
+  founder: {
+    name: "Yuvaraj Masilamani",
+    givenName: "Yuvaraj",
+    familyName: "Masilamani",
+    role: "Founder & Owner",
+    linkedin: "https://www.linkedin.com/in/yuvaraj-masilamani-2ba0a837/",
+  },
+  /**
    * Official social profiles (links confirmed from the owner's accounts, 15-Dec-2026). Shown as icons in
    * the footer and listed in the Organization schema's sameAs. When a custom Facebook username or LinkedIn
    * public URL is set, change the url here, in this one place.

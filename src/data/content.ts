@@ -132,6 +132,44 @@ export const testimonials = [
   { name: "Sirajudeen S", text: "Got a detailed diagnosis and honest service at 30% less cost than the authorized dealer. Highly technical and trustworthy!" },
 ];
 
+/**
+ * Plain-language buying/repair guidance (18-Dec-2026, GEO check: self-contained passages that
+ * search engines and AI assistants can quote). Built only from confirmed facts: diagnosis and
+ * estimate before work, genuine spare parts, chip-level repair, refurbished/new laptop sales.
+ * No prices, turnaround times or warranties (CLAUDE-SEO.md section 6).
+ */
+export type Guide = { title: string; paragraphs: string[] };
+
+export const repairOrReplace: Guide = {
+  title: "Should you repair or replace your laptop?",
+  paragraphs: [
+    "Repairing is usually worth it when one part has failed (the screen, keyboard, battery, charging port or a hinge) and the laptop otherwise does what you need. A motherboard fault doesn't always mean a new laptop either: chip-level repair replaces the faulty component instead of the whole board. An older laptop that feels slow can often be made faster with an SSD and more RAM.",
+    "Replacing can make more sense when the repair estimate comes close to the price of a comparable laptop, when parts for your model are no longer available, or when the laptop can't run the software you need even after an upgrade.",
+    "At Quantum Systems you get the diagnosis and the estimate before any work starts, so you can decide with the numbers in front of you. If you're weighing a repair against a replacement, ask us to compare it with our second-hand, refurbished and new laptops.",
+  ],
+};
+
+export const repairCostFactors: Guide = {
+  title: "What decides the cost of a laptop repair?",
+  paragraphs: [
+    "The cost depends on what's actually wrong, which is why we don't publish fixed prices. The main factors are the fault itself, the part needed and its price for your exact model (screens differ by size, resolution and touch; batteries and keyboards differ by model), and whether a motherboard fault can be fixed at chip level or needs a replacement board.",
+    "Liquid damage depends on how far the liquid reached. Apple MacBook parts generally cost more than parts for most Windows laptops. If your files need to be backed up or recovered first, that is extra work.",
+    "Quantum Systems inspects the laptop, explains the fault in plain language and gives you an estimate. Work starts only after you approve it, and we use genuine spare parts.",
+  ],
+};
+
+/** "Who owns / founded Quantum Systems?" questions, shown on /about with FAQPage markup. */
+export const founderFaqs = [
+  {
+    q: "Who is the founder of Quantum Systems?",
+    a: "Quantum Systems was founded by Yuvaraj Masilamani, who is its founder and owner. He opened the business in Chennai in January 2021, after working in computer installation and troubleshooting since 2006.",
+  },
+  {
+    q: "Who owns Quantum Systems in Chennai?",
+    a: "Yuvaraj Masilamani owns Quantum Systems, the laptop and computer service center with shops in Ashok Nagar (head office) and on CTH Road, Pattabiram, Chennai.",
+  },
+];
+
 export const processSteps = [
   { title: "Contact us", text: "Call, WhatsApp or visit either branch." },
   { title: "Describe the problem", text: "Tell us the device model and what's going wrong. Photos help." },

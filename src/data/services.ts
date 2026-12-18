@@ -4,6 +4,8 @@
  * replacement, accessories). No prices, turnaround times, warranties or certifications are
  * stated anywhere; keep it that way until the client confirms them in writing.
  */
+import { repairCostFactors, repairOrReplace, type Guide } from "./content";
+
 export type Service = {
   slug: string;
   name: string;
@@ -19,6 +21,8 @@ export type Service = {
   signs?: { title: string; items: string[] };
   faqs: { q: string; a: string }[];
   related: string[];
+  /** Longer guidance sections shown after "How it works" (see repairOrReplace in content.ts). */
+  guides?: Guide[];
 };
 
 export const services: Service[] = [
@@ -64,8 +68,10 @@ export const services: Service[] = [
       { q: "How much does a laptop repair cost?", a: "It depends on the fault and the parts needed, so we don't publish fixed prices. After diagnosis we'll give you an estimate and start work only after you approve it." },
       { q: "Will my data be safe?", a: "We don't need to access your personal files for most repairs. If a repair involves the drive or reinstalling Windows, we'll tell you beforehand. Back up important files if you can, or ask us about data backup and recovery." },
       { q: "What should I bring with the laptop?", a: "The laptop, its charger, and details of the problem (when it started, any error messages). For software work, have your login password ready." },
+      { q: "Is it worth repairing an old laptop?", a: "Often, yes. A single failed part such as the screen, battery or keyboard can be replaced, and an SSD and RAM upgrade can make an older laptop faster. Replacing makes more sense when the estimate is close to the price of a comparable laptop or parts for your model aren't available. We give you the estimate first, so you can decide." },
     ],
     related: ["chip-level-motherboard-repair", "laptop-screen-replacement", "laptop-battery-charging-repair", "laptop-overheating-service"],
+    guides: [repairOrReplace, repairCostFactors],
   },
   {
     slug: "chip-level-motherboard-repair",

@@ -73,6 +73,23 @@ export function websiteLd() {
   };
 }
 
+/** The founder and owner as a Person, linked to his LinkedIn profile (business.founder). */
+export function founderLd() {
+  const f = business.founder;
+  return {
+    "@type": "Person",
+    "@id": `${SITE_URL}/about#founder`,
+    name: f.name,
+    givenName: f.givenName,
+    familyName: f.familyName,
+    jobTitle: f.role,
+    url: absoluteUrl("/about"),
+    sameAs: [f.linkedin],
+    worksFor: { "@id": orgId },
+    knowsAbout: ["Laptop repair", "Chip-level motherboard repair", "MacBook repair", "IT hardware rental"],
+  };
+}
+
 export function organizationLd() {
   return {
     "@context": "https://schema.org",
@@ -85,6 +102,7 @@ export function organizationLd() {
     telephone: business.phones.primary.tel,
     description: business.description,
     foundingDate: business.founded,
+    founder: founderLd(),
     // Only profiles of this site's business: the branches' Google Business Profiles
     // and the official social pages (business.social). The old website is not
     // listed: quantumsystems.store is the only site in use.

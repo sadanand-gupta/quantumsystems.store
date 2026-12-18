@@ -22,10 +22,11 @@ export function GET() {
   add(
     `# ${business.name}`,
     "",
-    `> ${business.name} is an independent laptop and computer service center with two shops in Chennai, Tamil Nadu, India: a branch on CTH Road, Pattabiram, and a head office in Ashok Nagar. It repairs all laptop brands and desktops (including chip-level motherboard repair), sells new, refurbished and second-hand laptops, installs software and rents laptops and IT equipment. Established ${business.foundedDisplay}, with ${business.expertiseYears} years of computer repair experience (since ${business.experienceSince}).`,
+    `> ${business.name} is an independent laptop and computer service center with two shops in Chennai, Tamil Nadu, India: a branch on CTH Road, Pattabiram, and a head office in Ashok Nagar. It repairs all laptop brands and desktops (including chip-level motherboard repair), sells new, refurbished and second-hand laptops, installs software and rents laptops and IT equipment. Founded and owned by ${business.founder.name}. Established ${business.foundedDisplay}, with ${business.expertiseYears} years of computer repair experience (since ${business.experienceSince}).`,
     "",
     "## Key facts",
     `- Business name: ${business.name}`,
+    `- Founder and owner: ${business.founder.name} (${business.founder.linkedin})`,
     `- Established: ${business.foundedDisplay}`,
     `- Experience: ${business.expertiseYears} years in computer installation, troubleshooting and repair (since ${business.experienceSince})`,
     `- Phone: ${business.phones.primary.display} and ${business.phones.secondary.display}`,

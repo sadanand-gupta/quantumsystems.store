@@ -1,15 +1,15 @@
 import Image from "next/image";
 import { Eye, Target } from "lucide-react";
 import { business } from "@/data/business";
-import { strengths } from "@/data/content";
-import { pageMetadata } from "@/lib/seo";
-import { PageHeader, SectionHeading } from "@/components/ui/primitives";
+import { founderFaqs, strengths } from "@/data/content";
+import { faqLd, founderLd, pageMetadata } from "@/lib/seo";
+import { FaqList, JsonLd, PageHeader, SectionHeading } from "@/components/ui/primitives";
 import { BranchesStrip, CtaBand } from "@/components/home/blocks";
 
 export const metadata = pageMetadata({
   title: "About Us: Laptop Sales & Service, Chennai",
   description:
-    "Laptop and computer sales and service with 20 years of experience, since 2006. Visit Quantum Systems in Pattabiram and Ashok Nagar, Chennai, opened in 2021.",
+    "Quantum Systems, founded by Yuvaraj Masilamani in 2021: laptop sales and service in Pattabiram & Ashok Nagar, Chennai, with 20 years' experience since 2006.",
   path: "/about",
 });
 
@@ -45,6 +45,20 @@ export default function AboutPage() {
           <div className="card overflow-hidden">
             <Image src="/images/business/about.webp" alt="About Quantum Systems" width={1000} height={858} sizes="(min-width:1024px) 45vw, 100vw" className="h-auto w-full" />
           </div>
+        </div>
+      </section>
+
+      <section className="section pt-0">
+        <div className="container-x prose-qs">
+          <h2 className="!mt-0">Founder</h2>
+          <p className="max-w-3xl">
+            Quantum Systems was founded by <strong>{business.founder.name}</strong>, its founder and owner. {business.founder.givenName} has worked in computer
+            installation and troubleshooting since {business.experienceSince} and opened Quantum Systems in Chennai in {business.foundedDisplay}. He specialises
+            in chip-level laptop and MacBook repair and IT hardware rentals, and runs the Ashok Nagar head office and the Pattabiram branch.
+          </p>
+          <p className="max-w-3xl">
+            <a href={business.founder.linkedin} target="_blank" rel="noopener noreferrer">{business.founder.name} on LinkedIn</a>
+          </p>
         </div>
       </section>
 
@@ -84,6 +98,13 @@ export default function AboutPage() {
           </div>
         </div>
       </section>
+      <section className="section bg-soft">
+        <div className="container-x grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
+          <SectionHeading eyebrow="FAQ" title="About Quantum Systems" />
+          <FaqList faqs={founderFaqs} />
+        </div>
+      </section>
+      <JsonLd data={[{ "@context": "https://schema.org", ...founderLd() }, faqLd(founderFaqs)]} />
       <CtaBand />
     </>
   );

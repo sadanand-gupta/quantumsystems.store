@@ -6,6 +6,7 @@ import { fullAddress, getBranch, publishedBranches } from "@/data/locations";
 import { serviceAreas } from "@/data/areas";
 import { services } from "@/data/services";
 import { brands } from "@/data/brands";
+import { repairCostFactors } from "@/data/content";
 import { branchLd, faqLd, pageMetadata } from "@/lib/seo";
 import { telLink, whatsappLink } from "@/lib/whatsapp";
 import { FaqList, JsonLd, PageHeader, SectionHeading } from "@/components/ui/primitives";
@@ -98,6 +99,12 @@ export default async function BranchPage({ params }: Props) {
         <div className="container-x prose-qs">
           <h2 className="!mt-0">{b.local.title}</h2>
           {b.local.paragraphs.map((p) => <p key={p} className="max-w-3xl">{p}</p>)}
+          <h2>{repairCostFactors.title}</h2>
+          {repairCostFactors.paragraphs.map((p) => <p key={p} className="max-w-3xl">{p}</p>)}
+          <p className="max-w-3xl">
+            Not sure whether to fix an old laptop? Read{" "}
+            <Link href="/services/laptop-repair">should you repair or replace your laptop</Link>.
+          </p>
         </div>
       </section>
 
