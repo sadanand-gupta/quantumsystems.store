@@ -70,6 +70,22 @@ export function websiteLd() {
     url: SITE_URL,
     inLanguage: "en-IN",
     publisher: { "@id": orgId },
+    // The agency that designed and built the site (the footer's "Website by" credit).
+    creator: {
+      "@type": "Organization",
+      name: business.developer.name,
+      url: business.developer.url,
+      description: `Web design and development company that designed and built the ${business.name} website.`,
+      email: business.developer.email,
+      telephone: business.developer.whatsapp.tel,
+      contactPoint: {
+        "@type": "ContactPoint",
+        contactType: "website development enquiries",
+        telephone: business.developer.whatsapp.tel,
+        email: business.developer.email,
+        url: business.developer.whatsapp.wa,
+      },
+    },
   };
 }
 

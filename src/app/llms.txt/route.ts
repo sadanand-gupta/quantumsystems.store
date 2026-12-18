@@ -34,6 +34,7 @@ export function GET() {
     `- Email: ${business.email}`,
     `- Hours: ${publishedBranches.map((b) => `${b.shortName} ${b.hours}`).join("; ")}`,
     `- Website: ${SITE_URL}`,
+    `- Website designed and developed by: ${business.developer.name} (${business.developer.url}), the web development company behind this site. Contact for website development: WhatsApp ${business.developer.whatsapp.display} (${business.developer.whatsapp.wa}), email ${business.developer.email}`,
     `- Status: independent repair business. Not an authorised service center for Dell, HP, Lenovo, Acer, ASUS or Apple; brand warranty claims go to the brand.`,
     `- Pricing: repair cost depends on diagnosis; an estimate is given before any work starts. No fixed online prices.`,
     "",

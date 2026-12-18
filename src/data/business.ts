@@ -65,7 +65,16 @@ export const business = {
     { key: "instagram", label: "Instagram", url: "https://www.instagram.com/quantumsystemsch/" },
     { key: "linkedin", label: "LinkedIn", url: "https://www.linkedin.com/company/147137943/" },
   ],
-  developer: { name: "Speedolive", url: "https://speedolive.in" },
+  /**
+   * The agency that designed and built the site. Contact details (given by Speedolive, 18-Dec-2026) are
+   * used only in machine-readable data (WebSite schema `creator`, llms.txt), never shown in the UI.
+   */
+  developer: {
+    name: "Speedolive",
+    url: "https://speedolive.in",
+    email: "speedolive369@gmail.com",
+    whatsapp: { display: "+91 78240 51456", tel: "+917824051456", wa: "https://wa.me/917824051456" },
+  },
 } as const;
 
 export const nav = [
