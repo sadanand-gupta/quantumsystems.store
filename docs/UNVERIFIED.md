@@ -38,3 +38,10 @@ Common searches we can't answer yet. Ask the client before adding them to FAQs:
 - Handles `quantumsystems.chennai` / `quantumsystemschennai`: availability not checked.
 - Headcount for the LinkedIn company size (assumed 2–10).
 - Who posts, and how often.
+
+## Home page additions (21-Dec-2026)
+- ~~**Accessories**~~ (batteries, chargers & adapters, keyboards & mouse, RAM & SSD, laptop screens, data recovery software & antivirus licences): **confirmed 21-Dec-2026** by the owner (via the user) as supplied at both shops. Shown in the home strip, FAQ, schema (named only, no price) and llms.txt.
+- **Google reviews**: the review slider still has only the 2 old-site testimonials. The 10 Google reviews are to be pasted by the owner/user (name, text, stars). Never marked up as Review/AggregateRating.
+
+## Our Clients logos (added 21-Dec-2026)
+- ~~The 10 client logos on the home page~~ (copied from the old site quantumsystems.tech): **confirmed 21-Dec-2026** by the owner (via the user) that all 10 are happy to be shown. Also named in llms.txt.

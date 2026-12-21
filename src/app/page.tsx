@@ -1,6 +1,6 @@
 import Image from "next/image";
 import Link from "next/link";
-import { ArrowRight, Check, Cpu, Layers, MapPin, Navigation, Phone, Quote, Receipt, ShieldCheck, Store, Wrench } from "lucide-react";
+import { ArrowRight, Check, Cpu, Layers, MapPin, Navigation, Phone, Receipt, ShieldCheck, Store, Wrench } from "lucide-react";
 import { business } from "@/data/business";
 import { publishedBranches } from "@/data/locations";
 import { serviceCategories, services } from "@/data/services";
@@ -18,12 +18,18 @@ import { BranchCard, CtaBand } from "@/components/home/blocks";
 import { ProductCard } from "@/components/products/ProductCard";
 import { ImageSlider } from "@/components/ui/ImageSlider";
 import { ImageMarquee } from "@/components/ui/ImageMarquee";
+import { AccessoriesMarquee } from "@/components/ui/AccessoriesMarquee";
+import { accessories, accessoryServiceLinks } from "@/data/accessories";
+import { ReviewSlider } from "@/components/ui/ReviewSlider";
+import { CountUp } from "@/components/ui/CountUp";
+import { ClientLogos } from "@/components/ui/ClientLogos";
+import { clients } from "@/data/clients";
 import { gallery, heroSlides } from "@/data/gallery";
 
 export const metadata = pageMetadata({
   title: "Laptop Service Center in Pattabiram & Ashok Nagar, Chennai",
   description:
-    "Laptop service center and laptop shop in Pattabiram (CTH Road) and Ashok Nagar, Chennai. All-brand repair, chip-level experts, used & new laptops.",
+    "Laptop service center & shop in Pattabiram (CTH Road) and Ashok Nagar, Chennai. All-brand & chip-level repair, used & new laptops, batteries, chargers, SSD.",
   path: "/",
   absoluteTitle: true,
 });
@@ -104,6 +110,29 @@ export default function HomePage() {
         </div>
       </section>
 
+      {/* ACCESSORIES STRIP */}
+      <section aria-labelledby="accessories-title" className="border-b border-line bg-soft py-10">
+        <div className="container-x mb-6 flex flex-col gap-1 sm:flex-row sm:items-end sm:justify-between">
+          <div>
+            <p className="text-sm font-semibold text-brand-700">Laptop accessories</p>
+            <h2 id="accessories-title" className="text-2xl font-extrabold tracking-tight text-ink sm:text-3xl">Batteries, chargers, upgrades &amp; more</h2>
+          </div>
+          <p className="text-sm text-muted">Tap any item to check availability on WhatsApp.</p>
+        </div>
+        <AccessoriesMarquee items={accessories} />
+        <div className="container-x mt-6">
+          <p className="max-w-3xl text-sm leading-relaxed text-muted">
+            Our Pattabiram and Ashok Nagar shops supply laptop batteries, chargers and adapters, keyboards and mouse, RAM and SSDs, laptop screens, and data recovery software and antivirus licences. Send your laptop&apos;s model number on WhatsApp and we&apos;ll confirm what is available.
+          </p>
+          <p className="mt-3 flex flex-wrap items-center gap-x-4 gap-y-2 text-sm font-semibold">
+            <span className="text-muted">We also fit them:</span>
+            {accessoryServiceLinks.map((l) => (
+              <Link key={l.href} href={l.href} className="text-brand-700 hover:underline">{l.label}</Link>
+            ))}
+          </p>
+        </div>
+      </section>
+
       {/* BRAND STRIP */}
       <section aria-label="Brands we repair" className="border-b border-line bg-white">
         <div className="container-x flex flex-col items-center gap-6 py-10 lg:flex-row lg:justify-between">
@@ -124,20 +153,29 @@ export default function HomePage() {
       <section aria-label="Quantum Systems at a glance" className="border-b border-line bg-white">
         <dl className="container-x grid grid-cols-2 divide-line py-10 lg:grid-cols-4 lg:divide-x">
           {[
-            [`${business.expertiseYears} years`, `Computer repair experience, since ${business.experienceSince}`],
-            ["2021", `Shop established, ${business.foundedDisplay}`],
-            ["2 branches", "Pattabiram & Ashok Nagar"],
-            ["24/7", "Online enquiries on WhatsApp"],
-          ].map(([v, l]) => (
+            { n: <CountUp to={Number(business.expertiseYears)} suffix=" years" />, l: `Computer repair experience, since ${business.experienceSince}` },
+            { n: <CountUp to={2021} from={2000} />, l: `Shop established, ${business.foundedDisplay}` },
+            { n: <CountUp to={2} suffix=" branches" duration={1000} />, l: "Pattabiram & Ashok Nagar" },
+            { n: <CountUp to={24} suffix="/7" />, l: "Online enquiries on WhatsApp" },
+          ].map(({ n, l }) => (
             <div key={l} className="px-4 py-3 text-center lg:px-8">
               <dt className="sr-only">{l}</dt>
               <dd>
-                <span className="text-gradient block text-3xl font-extrabold tracking-tight sm:text-4xl">{v}</span>
+                <span className="text-gradient block text-3xl font-extrabold tracking-tight sm:text-4xl">{n}</span>
                 <span className="mt-1 block text-sm font-medium text-muted">{l}</span>
               </dd>
             </div>
           ))}
         </dl>
+      </section>
+
+      {/* OUR CLIENTS */}
+      <section aria-labelledby="clients-title" className="border-b border-line bg-soft py-12">
+        <div className="container-x mb-8 text-center">
+          <p className="text-sm font-semibold text-brand-700">Trusted by businesses &amp; institutions</p>
+          <h2 id="clients-title" className="text-2xl font-extrabold tracking-tight text-ink sm:text-3xl">Our Clients</h2>
+        </div>
+        <ClientLogos items={clients} />
       </section>
 
       {/* SERVICES: bento */}
@@ -290,15 +328,7 @@ export default function HomePage() {
         <section className="section">
           <div className="container-x">
             <SectionHeading eyebrow="What customers say" title="Feedback from our customers" center />
-            <div className="mx-auto mt-10 grid max-w-4xl gap-6 md:grid-cols-2">
-              {testimonials.map((t) => (
-                <figure key={t.name} className="card reveal p-7">
-                  <Quote className="h-7 w-7 text-brand" aria-hidden />
-                  <blockquote className="mt-4 text-lg leading-relaxed text-ink">{t.text}</blockquote>
-                  <figcaption className="mt-5 text-sm font-semibold text-muted">— {t.name}</figcaption>
-                </figure>
-              ))}
-            </div>
+            <ReviewSlider items={testimonials} interval={5000} />
             <p className="mt-8 text-center">
               <a href={business.reviewsUrl} target="_blank" rel="noopener noreferrer" className="font-semibold text-brand-700 hover:underline">Read our reviews on Google →</a>
             </p>
@@ -349,9 +379,9 @@ export default function HomePage() {
       <section className="section bg-soft">
         <div className="container-x grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
           <SectionHeading eyebrow="FAQ" title="Questions customers ask us" text="Can't find your answer? Call or WhatsApp. We're happy to help." />
-          <FaqList faqs={generalFaqs.slice(2, 12)} />
+          <FaqList faqs={generalFaqs.slice(2, 13)} />
         </div>
-        <JsonLd data={faqLd(generalFaqs.slice(2, 12))} />
+        <JsonLd data={faqLd(generalFaqs.slice(2, 13))} />
       </section>
 
       {/* Both shops, so the home page carries full local-business details (same @id as the branch pages). */}

@@ -27,6 +27,16 @@ const jobs = [
   ["mac-rental.png", "services/mac-rental.webp", 800],
   ["projector-rental.png", "services/projector-rental.webp", 800],
   ["about.png", "business/about.webp", 1000],
+  ["client-lucas-tvs.png", "clients/lucas-tvs.webp", 420, "trim"],
+  ["client-unislink.jpg", "clients/unislink.webp", 420, "trim"],
+  ["client-rajalakshmi-school-of-business.jpg", "clients/rajalakshmi-school-of-business.webp", 420, "trim"],
+  ["client-sibas-ultrasonics.png", "clients/sibas-ultrasonics.webp", 420, "trim"],
+  ["client-great-lakes.png", "clients/great-lakes.webp", 420, "trim"],
+  ["client-crystal-delta.png", "clients/crystal-delta.webp", 420, "trim"],
+  ["client-aravind-laboratories.jpg", "clients/aravind-laboratories.webp", 420, "trim"],
+  ["client-amshuhu-itech.png", "clients/amshuhu-itech.webp", 420, "trim"],
+  ["client-geekayvee-hydraulics.png", "clients/geekayvee-hydraulics.webp", 420, "trim"],
+  ["client-growsmart.png", "clients/growsmart.webp", 420, "trim"],
 ];
 
 for (const [src, out, width, kind] of jobs) {
@@ -38,6 +48,8 @@ for (const [src, out, width, kind] of jobs) {
     let img = sharp(inPath).rotate();
     // hero: original has large empty white margin above the laptops
     if (kind === "crop-hero") img = img.extract({ left: 150, top: 850, width: 3800, height: 1900 });
+    // client logos: cut the empty margin so every logo fills its card
+    if (kind === "trim") img = img.trim({ threshold: 18 });
     img = img.resize({ width, withoutEnlargement: true });
     if (kind === "pngonly") await img.png({ compressionLevel: 9 }).toFile(outPath);
     else await img.webp({ quality: kind === "png" ? 90 : 78 }).toFile(outPath);

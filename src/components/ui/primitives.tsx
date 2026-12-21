@@ -3,6 +3,7 @@ import { ChevronRight } from "lucide-react";
 import { breadcrumbLd } from "@/lib/seo";
 
 import { cx } from "./styles";
+import { FaqAccordion } from "./FaqAccordion";
 export { btn, cx } from "./styles";
 
 export function JsonLd({ data }: { data: object | object[] }) {
@@ -80,18 +81,6 @@ export function SectionHeading({ eyebrow, title, text, center }: { eyebrow?: str
   );
 }
 
-export function FaqList({ faqs }: { faqs: { q: string; a: string }[] }) {
-  return (
-    <div className="divide-y divide-line rounded-2xl border border-line bg-white shadow-[var(--shadow-card)]">
-      {faqs.map((f) => (
-        <details key={f.q} className="group px-5 py-5 sm:px-7 [&[open]]:bg-brand-50/40">
-          <summary className="flex cursor-pointer list-none items-start justify-between gap-4 font-semibold text-ink [&::-webkit-details-marker]:hidden">
-            <h3 className="text-base font-semibold">{f.q}</h3>
-            <span aria-hidden className="mt-0.5 grid h-6 w-6 shrink-0 place-items-center rounded-full border border-line text-brand-700 transition-transform group-open:rotate-45">+</span>
-          </summary>
-          <p className="mt-3 leading-relaxed text-muted">{f.a}</p>
-        </details>
-      ))}
-    </div>
-  );
+export function FaqList({ faqs, initial = 3 }: { faqs: { q: string; a: string }[]; initial?: number }) {
+  return <FaqAccordion faqs={faqs} initial={initial} />;
 }

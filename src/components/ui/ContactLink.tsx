@@ -14,12 +14,14 @@ export function ContactLink({
   href,
   label,
   className,
+  tabIndex,
   children,
 }: {
   kind: Kind;
   href: string;
   label?: string;
   className?: string;
+  tabIndex?: number;
   children: React.ReactNode;
 }) {
   const external = kind !== "call";
@@ -27,6 +29,7 @@ export function ContactLink({
     <a
       href={href}
       className={className}
+      tabIndex={tabIndex}
       // `label` is the analytics tag only. The link text is the accessible name
       // (an aria-label that differs from the visible text fails WCAG 2.5.3).
       data-track={label}

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 300" role="img" aria-hidden="true">
+<defs><linearGradient id="g6" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2f9e8"/><stop offset="1" stop-color="#d7ecf7"/></linearGradient>
+<linearGradient id="d" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#1d2b44"/><stop offset="1" stop-color="#0b1220"/></linearGradient></defs>
+<rect width="400" height="300" fill="url(#g6)"/>
+<circle cx="340" cy="40" r="90" fill="#fff" opacity=".35"/><circle cx="40" cy="280" r="80" fill="#fff" opacity=".3"/>
+<ellipse cx="200" cy="262" rx="130" ry="10" fill="#0b1220" opacity=".12"/>
+
+<rect x="80" y="60" width="130" height="170" rx="10" fill="#0b1220"/><rect x="92" y="72" width="106" height="146" rx="6" fill="#00739c"/>
+<path d="M145 100l38 14v30c0 28-17 44-38 54-21-10-38-26-38-54v-30z" fill="#fff"/><path d="M127 150l14 14 26-30" fill="none" stroke="#4f7a1a" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<rect x="228" y="110" width="108" height="130" rx="10" fill="#fff" stroke="#0b1220" stroke-width="4"/><rect x="228" y="110" width="108" height="26" rx="10" fill="#8ac73e"/>
+<text x="282" y="128" text-anchor="middle" font-family="Arial" font-size="13" font-weight="800" fill="#0b1220">LICENCE</text>
+<path d="M244 160h76M244 178h60M244 196h70" stroke="#b9c3d4" stroke-width="7" stroke-linecap="round"/>
+<ellipse cx="282" cy="222" rx="16" ry="0" fill="none"/></svg>

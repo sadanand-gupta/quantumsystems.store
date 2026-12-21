@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { SITE_URL, business } from "@/data/business";
 import { publishedBranches, type Branch } from "@/data/locations";
 import { services, type Service } from "@/data/services";
+import { accessories } from "@/data/accessories";
 import type { Product } from "@/data/products";
 
 export const absoluteUrl = (path = "/") => `${SITE_URL}${path === "/" ? "" : path}`;
@@ -156,10 +157,14 @@ export function branchLd(b: Branch) {
     knowsAbout: ["Laptop repair", "Desktop repair", "Chip-level motherboard repair", "Laptop service center", "Second-hand laptops"],
     openingHoursSpecification: openingHours(b),
     areaServed: [b.locality, ...b.nearby].map((n) => ({ "@type": "Place", name: `${n}, Chennai` })),
-    makesOffer: [...services.map((s) => s.name), "Refurbished & second-hand laptop sales", "Laptop and IT equipment rental"].map((n) => ({
-      "@type": "Offer",
-      itemOffered: { "@type": "Service", name: n },
-    })),
+    makesOffer: [
+      ...[...services.map((s) => s.name), "Refurbished & second-hand laptop sales", "Laptop and IT equipment rental"].map((n) => ({
+        "@type": "Offer",
+        itemOffered: { "@type": "Service", name: n },
+      })),
+      // Accessories: named only, with no price (CLAUDE-SEO.md section 6)
+      ...accessories.map((a) => ({ "@type": "Offer", itemOffered: { "@type": "Product", name: a.label } })),
+    ],
   };
 }
 

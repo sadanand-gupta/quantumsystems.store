@@ -43,7 +43,7 @@ Keep this mapping stable. Two pages must not target the same primary phrase.
 
 | URL | Primary theme | Secondary themes |
 |-----|---------------|------------------|
-| `/` | laptop service center in Pattabiram & Ashok Nagar (client's priority: local ranking in the listed areas, 12-Dec-2026) | laptop service center / laptop shop Chennai, near me |
+| `/` | laptop service center in Pattabiram & Ashok Nagar (client's priority: local ranking in the listed areas, 12-Dec-2026) | laptop service center / laptop shop Chennai, near me, laptop battery / charger / RAM / SSD / screen shop Chennai (accessories strip, 21-Dec-2026) |
 | `/locations/pattabiram` | laptop service center Pattabiram | laptop repair Pattabiram, computer repair Pattabiram, laptop shop CTH Road |
 | `/locations/ashok-nagar` | laptop repair Ashok Nagar Chennai | laptop service Ashok Nagar, computer repair K.K. Nagar / West Mambalam |
 | `/service-areas/avadi` | laptop repair Avadi | computer repair Avadi, laptop service near Avadi |
@@ -153,7 +153,7 @@ Implemented in `src/lib/seo.ts`:
 - `BreadcrumbList`: every inner page.
 - `FAQPage`: pages with a visible FAQ. The FAQ must be visible on the page.
 
-**Never** add `Review` or `AggregateRating` markup about ourselves (self-serving reviews aren't eligible). Never put service areas in `address`. Validate with the Rich Results Test after every change.
+**Never** add `Review` or `AggregateRating` markup about ourselves (self-serving reviews aren't eligible). This also covers the home review slider and the Our Clients strip. Never put service areas in `address`. Validate with the Rich Results Test after every change.
 
 ## 6a. Strong claims we CAN use (true, confirmed 8-Dec-2026)
 Use these in place of "No.1 / authorised / certified":
@@ -164,6 +164,13 @@ Use these in place of "No.1 / authorised / certified":
 - "**Genuine spare parts**", "**transparent pricing**", "**on-site support and pickup & drop**" (owner's Company Profile, 10-Dec-2026; coverage areas not confirmed)
 - "**Established January 2021**" (confirmed 12-Dec-2026; was 2023) and "**20 years of experience**" in computer installation and troubleshooting, since 2006 (confirmed by the owner 12-Dec-2026; it replaces "7 years"). Never write "20 years in business": the shop opened in 2021.
 - "**No.1 / best** laptop service center": the client's decision (8-Dec-2026). It lives only in `business.claim` plus a few meta descriptions. ASCI expects such claims to be substantiated, so keep it out of JSON-LD, and if challenged, change `business.claim`.
+
+### 5a. Home-page sections added 21-Dec-2026 (SEO / AEO / GEO)
+- **Accessories strip**: heading + factual paragraph + links to the matching repair pages (battery, screen, keyboard, SSD/RAM, data recovery, Windows). Named in `branchLd` `makesOffer` as `Product` with **no price**. Answered in the home FAQ ("Do you sell laptop batteries, chargers, keyboards, RAM and SSDs?") and listed in `/llms.txt`. Say availability depends on the model; never prices or stock claims.
+- **FAQ "See more"**: all questions stay in the HTML (`hidden` attribute), and the home `FAQPage` JSON-LD lists the same 11 questions that are on the page.
+- **Our Clients**: logos with `"<name> logo"` alt text; the names are in `/llms.txt`. No schema, and no claims beyond "our clients".
+- **Stats count-up**: the server HTML holds the final numbers; the animation never replaces them with 0.
+- After deploy: submit the home URL to IndexNow (`npm run indexnow`) and request indexing in GSC.
 
 ## 6. Content rules: things we must not say
 

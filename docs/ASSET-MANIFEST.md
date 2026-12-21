@@ -23,6 +23,8 @@ All originals are in `_source/original-images/`, downloaded 7-Dec-2026 from `htt
 | services/network-rental.webp | network-switch-with-cables.jpg | Network switch | Rentals | Stock-style |
 | services/mac-rental.webp | rental_apple-removebg-preview.png | Apple devices | Rentals | Stock-style |
 | services/projector-rental.webp | projector.png | Projector | Rentals | Stock-style |
+| accessories/*.svg (6 files: battery, charger, keyboard, ram, screen, software) | none: drawn for this site (21-Dec-2026) | Illustrations of laptop accessories | Home accessories strip | Illustrations, not product photos. Replace with real shop photos when sent |
+| clients/*.webp (10 files) | 1 .client.png … 10 . client.png on the old site, kept as `client-<name>.*` in `_source/original-images/` | Client logos (Lucas TVS, Unislink, Rajalakshmi School of Business, SIBAS Ultrasonics, Great Lakes Institute of Management, Crystal Delta, Aravind Laboratories, Amshuhu iTech Solution, Geekayvee Hydraulics, GrowSmart) | Home "Our Clients" strip | Logos belong to their owners; names read from the logos. Confirm permission (UNVERIFIED #9) |
 
 Since 11-Dec-2026 every image above is also used in `src/data/gallery.ts` (home hero slider, home "Repair · Buy · Rent" strip, rentals/sales/service sliders). Alt text there describes the image, never "our shop".
 

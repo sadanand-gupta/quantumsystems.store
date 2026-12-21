@@ -117,6 +117,10 @@ export const generalFaqs = [
     a: "Often, yes. An SSD and/or more RAM can make an older laptop much faster. We'll check what your model supports and recommend an upgrade that's worth doing.",
   },
   {
+    q: "Do you sell laptop batteries, chargers, keyboards, RAM and SSDs?",
+    a: "Yes. At our Pattabiram and Ashok Nagar shops we supply laptop batteries, chargers and adapters, keyboards and mouse, RAM and SSDs, laptop screens, and data recovery software and antivirus licences. Parts depend on your laptop's brand and exact model, so send the model number on WhatsApp and we'll confirm what is available. We can also fit the part for you.",
+  },
+  {
     q: "Do you rent out laptops and IT equipment?",
     a: "Yes. We rent laptops, desktops, Mac devices, network switches, servers and projectors. Contact us with the quantity and dates you need.",
   },

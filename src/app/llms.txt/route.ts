@@ -4,6 +4,8 @@ import { services } from "@/data/services";
 import { serviceAreas } from "@/data/areas";
 import { brands } from "@/data/brands";
 import { rentals, generalFaqs } from "@/data/content";
+import { accessories } from "@/data/accessories";
+import { clients } from "@/data/clients";
 
 /**
  * /llms.txt: a plain-text summary of the business for AI assistants
@@ -63,6 +65,12 @@ export function GET() {
     "## Sales and rentals",
     `- [Refurbished, second-hand and new laptops](${u("/refurbished-laptops")}): ${business.brandsSold.join(", ")}; business, student, gaming, ultrabook and 2-in-1 laptops; stock changes often, so ask on WhatsApp`,
     `- [Rentals](${u("/rentals")}): ${rentals.map((r) => r.name).join(", ")}`,
+    "",
+    "## Laptop accessories and upgrades (sold at both shops; availability depends on the laptop model, so ask on WhatsApp; no fixed online prices)",
+    ...accessories.map((a) => `- ${a.label}: ${a.detail}`),
+    "",
+    "## Clients",
+    `- Businesses and institutions shown as clients on the website: ${clients.map((c) => c.name).join(", ")}.`,
     "",
     "## Frequently asked questions",
   );
