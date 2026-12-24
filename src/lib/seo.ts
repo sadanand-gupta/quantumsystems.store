@@ -162,8 +162,10 @@ export function branchLd(b: Branch) {
         "@type": "Offer",
         itemOffered: { "@type": "Service", name: n },
       })),
-      // Accessories: named only, with no price (CLAUDE-SEO.md section 6)
-      ...accessories.map((a) => ({ "@type": "Offer", itemOffered: { "@type": "Product", name: a.label } })),
+      // Accessories: named only, with no price (CLAUDE-SEO.md section 6). Plain Offers, not
+      // Product: Google flags a Product without price/reviews as an invalid product snippet
+      // (Search Console, 24-Dec-2026: "Product snippets: 12 invalid items").
+      ...accessories.map((a) => ({ "@type": "Offer", name: a.label, category: "Laptop accessories and spare parts" })),
     ],
   };
 }
