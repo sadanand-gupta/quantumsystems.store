@@ -167,7 +167,7 @@ Use these in place of "No.1 / authorised / certified":
 
 ### 5a. Home-page sections added 21-Dec-2026 (SEO / AEO / GEO)
 - **Accessories strip**: heading + factual paragraph + links to the matching repair pages (battery, screen, keyboard, SSD/RAM, data recovery, Windows). Named in `branchLd` `makesOffer` as `Product` with **no price**. Answered in the home FAQ ("Do you sell laptop batteries, chargers, keyboards, RAM and SSDs?") and listed in `/llms.txt`. Say availability depends on the model; never prices or stock claims.
-- **FAQ "See more"**: all questions stay in the HTML (`hidden` attribute), and the home `FAQPage` JSON-LD lists the same 11 questions that are on the page.
+- **FAQ "See more"**: all questions stay in the HTML (`hidden` attribute), and the home `FAQPage` JSON-LD lists the same 15 questions that are on the page (4 added 24-Dec-2026 for the client keyword sheets).
 - **Our Clients**: logos with `"<name> logo"` alt text; the names are in `/llms.txt`. No schema, and no claims beyond "our clients".
 - **Stats count-up**: the server HTML holds the final numbers; the animation never replaces them with 0.
 - After deploy: submit the home URL to IndexNow (`npm run indexnow`) and request indexing in GSC.

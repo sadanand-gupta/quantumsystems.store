@@ -39,7 +39,7 @@ export default async function BrandPage({ params }: Props) {
   const msg = `Hello Quantum Systems, I have a ${b.name} laptop (model: ___) with this problem: ___`;
   const faqs = [
     {
-      q: `Is Quantum Systems an authorised ${b.name} service center?`,
+      q: `Is Quantum Systems an authorised ${b.name} laptop service center?`,
       a: `No. We are an independent laptop repair business. For repairs covered by ${b.maker ?? b.name}'s warranty, contact ${b.maker ?? b.name} or its authorised service center. For out-of-warranty repairs, upgrades and chip-level work, we can help.`,
     },
     {
@@ -55,9 +55,14 @@ export default async function BrandPage({ params }: Props) {
       a: "At our head office, No. 83/2, 1st Floor, 53rd Street, 7th Avenue, Ashok Nagar, Chennai 600083. It's also the nearest Quantum Systems shop for West Mambalam and T. Nagar.",
     },
     {
+      q: `Where can I get ${label} service near me?`,
+      a: `At our Pattabiram and Ashok Nagar shops. Both offer independent ${label} service: repairs, upgrades and chip-level motherboard work for out-of-warranty laptops.`,
+    },
+    {
       q: `How much does ${label.toLowerCase()} repair cost?`,
       a: "It depends on the model, the fault and the parts. We diagnose first and give you an estimate before starting.",
     },
+    ...(b.faqs ?? []),
   ];
   const svc = services.filter((s) => s.slug !== "printer-repair" && s.slug !== "desktop-repair" && (b.slug === "macbook-repair" || s.slug !== "mac-repair"));
 
@@ -94,6 +99,14 @@ export default async function BrandPage({ params }: Props) {
               <ul className="!list-none !pl-0 space-y-2.5">
                 {b.common.map((c) => <li key={c} className="flex gap-2.5"><Check className="mt-1 h-4 w-4 shrink-0 text-leaf-700" aria-hidden />{c}</li>)}
               </ul>
+              {b.repairs && (
+                <>
+                  <h2>{b.repairs.title}</h2>
+                  <ul className="!list-none !pl-0 grid gap-2.5 sm:grid-cols-2">
+                    {b.repairs.items.map((c) => <li key={c} className="flex gap-2.5"><Check className="mt-1 h-4 w-4 shrink-0 text-leaf-700" aria-hidden />{c}</li>)}
+                  </ul>
+                </>
+              )}
             </div>
           </div>
           <aside className="space-y-4 lg:sticky lg:top-24 lg:self-start">

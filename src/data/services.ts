@@ -40,6 +40,7 @@ export const services: Service[] = [
     intro: [
       "A laptop that won't boot, won't charge, overheats or has a broken screen holds up your work and studies. Quantum Systems repairs laptops of all major brands (HP, Dell, Lenovo, Acer, ASUS and Apple) at our Ashok Nagar and Pattabiram shops in Chennai.",
       "Every repair starts with a diagnosis. We find the actual cause, explain it to you in plain language, and give you an estimate before any work begins.",
+      "Looking for a laptop repair shop or a laptop technician near you? Both our shops are full laptop service centers with experienced technicians, so you get laptop service, parts and upgrades in one place.",
     ],
     includes: [
       "Laptop not powering on or not booting",
@@ -67,6 +68,7 @@ export const services: Service[] = [
       { q: "Which laptop brands do you repair?", a: "We work on all major brands, including HP, Dell, Lenovo, Acer, ASUS and Apple MacBooks. If you have a less common brand, share the model and we'll confirm." },
       { q: "How much does a laptop repair cost?", a: "It depends on the fault and the parts needed, so we don't publish fixed prices. After diagnosis we'll give you an estimate and start work only after you approve it." },
       { q: "Will my data be safe?", a: "We don't need to access your personal files for most repairs. If a repair involves the drive or reinstalling Windows, we'll tell you beforehand. Back up important files if you can, or ask us about data backup and recovery." },
+      { q: "Do you handle urgent laptop repairs?", a: "Yes, tell us it's urgent when you call or WhatsApp, with the model and the problem. After diagnosis we'll tell you how soon it can be done; that depends on the fault and whether the part is in stock." },
       { q: "What should I bring with the laptop?", a: "The laptop, its charger, and details of the problem (when it started, any error messages). For software work, have your login password ready." },
       { q: "Is it worth repairing an old laptop?", a: "Often, yes. A single failed part such as the screen, battery or keyboard can be replaced, and an SSD and RAM upgrade can make an older laptop faster. Replacing makes more sense when the estimate is close to the price of a comparable laptop or parts for your model aren't available. We give you the estimate first, so you can decide." },
     ],
@@ -89,8 +91,9 @@ export const services: Service[] = [
       "Quantum Systems does board-level diagnostics on faulty ICs, broken power-supply circuits and GPU-related problems, using BGA rework stations, oscilloscopes and diagnostic tools. Where the board can be repaired, this often costs much less than a new motherboard.",
     ],
     includes: [
-      "No power / dead laptop diagnosis",
-      "Power-supply circuit and charging-section faults",
+      "Dead laptop repair: no power, no display",
+      "Laptop not turning on repair",
+      "Laptop power issue fix: power-supply circuit and charging-section faults",
       "Faulty ICs and components",
       "GPU and display-circuit problems",
       "Liquid-damage assessment and board cleaning",
@@ -98,6 +101,8 @@ export const services: Service[] = [
     ],
     faqs: [
       { q: "What is chip-level repair?", a: "It means repairing the motherboard at component level, finding and replacing the specific failed chip or circuit, instead of swapping the entire board." },
+      { q: "My laptop is not turning on. Can you repair it?", a: "Usually, yes. A laptop that won't turn on can have a faulty adapter, battery, power button, or a failed component in the motherboard's power circuit. We test each part, and if the motherboard is the cause, we repair it at chip level." },
+      { q: "Where can I get laptop motherboard repair near me?", a: "At either Quantum Systems shop, in Pattabiram or Ashok Nagar. Both do chip-level laptop motherboard repair for all major brands, including dead laptops and power issues." },
       { q: "Can every motherboard be repaired?", a: "Not always. Some damage (for example severe liquid corrosion or a cracked board) can't be repaired reliably. We'll tell you after diagnosis whether a repair is practical." },
       { q: "Do you repair MacBook logic boards?", a: "Share your MacBook model and the fault with us and we'll tell you what we can do after inspection." },
     ],
@@ -119,13 +124,16 @@ export const services: Service[] = [
       "We check which it is before replacing anything, then source a compatible panel for your exact model.",
     ],
     includes: [
-      "Cracked or broken screen replacement",
+      "Cracked laptop screen repair and broken screen replacement",
+      "Display replacement for all major laptop brands",
       "Lines, flicker and dead-pixel diagnosis",
       "Display cable and hinge-related faults",
       "Backlight / no-display diagnosis",
     ],
     faqs: [
       { q: "How do I check if my screen is available?", a: "Send us your laptop's brand and exact model number (usually on the sticker underneath) on WhatsApp. We'll check panel availability and give you an estimate." },
+      { q: "How much does laptop display repair cost?", a: "It depends on your laptop model and the type of panel (size, resolution, touch or non-touch), so we don't publish fixed prices. Send the exact model on WhatsApp and we'll give you an estimate before any work." },
+      { q: "Where can I get a laptop display replacement near me?", a: "At our Pattabiram and Ashok Nagar shops. We check whether the fault is the panel, the cable or the motherboard first, then replace the display with a compatible panel for your model." },
       { q: "My screen is black but the laptop seems on. Is it the screen?", a: "Not necessarily. It can be the panel, the cable, or a motherboard fault. We diagnose it before recommending a replacement." },
     ],
     related: ["laptop-repair", "chip-level-motherboard-repair"],
@@ -146,6 +154,7 @@ export const services: Service[] = [
     ],
     includes: ["Keyboard (keypad) replacement", "Liquid-spill inspection", "Touchpad repair and replacement", "Keyboard cable and connector faults"],
     faqs: [
+      { q: "Where can I get laptop keyboard replacement near me?", a: "At our Pattabiram and Ashok Nagar shops. Send your laptop's model on WhatsApp and we'll check keyboard availability and give you an estimate." },
       { q: "I spilled water on my laptop. What should I do?", a: "Switch it off right away, unplug it, don't try to power it on again, and bring it to us as soon as possible. Liquid can damage the motherboard as well as the keyboard." },
     ],
     related: ["laptop-repair", "chip-level-motherboard-repair"],
@@ -165,7 +174,7 @@ export const services: Service[] = [
       "On many older laptops and desktops that still use a hard disk, replacing the hard disk with an SSD is the single biggest speed improvement. Adding RAM helps when you run many programs or browser tabs at once.",
       "We check what your machine supports, recommend a sensible upgrade, and can move your existing Windows and files across where possible.",
     ],
-    includes: ["HDD to SSD upgrade", "RAM upgrade (compatibility checked)", "Windows installation or migration", "Performance clean-up and optimisation"],
+    includes: ["Laptop SSD upgrade (HDD to SSD)", "Laptop RAM upgrade (compatibility checked)", "Windows installation or migration", "Slow laptop speed-up service: performance clean-up and optimisation"],
     faqs: [
       { q: "Will an SSD make my laptop faster?", a: "If your laptop currently uses a hard disk (HDD), an SSD usually makes start-up and opening apps much quicker. We'll check your model first." },
       { q: "Can you keep my files when upgrading?", a: "In most cases we can clone or migrate your existing drive. We'll confirm before starting." },
@@ -193,6 +202,7 @@ export const services: Service[] = [
       items: ["Stop using the drive straight away", "Don't install recovery software onto the same drive", "If the drive clicks or makes noise, switch it off and bring it in"],
     },
     faqs: [
+      { q: "Where can I get laptop data recovery near me?", a: "At our Pattabiram and Ashok Nagar shops. Bring the laptop or the drive, stop using it in the meantime, and we'll tell you what can be recovered before we start." },
       { q: "Can you recover data from any drive?", a: "Not always. It depends on the type and extent of the damage. We'll assess the drive and tell you the likely outcome before you decide." },
       { q: "Is my data kept private?", a: "Your data is used only to complete the recovery you asked for. Tell us which folders matter most so we can focus on them." },
     ],
@@ -211,9 +221,11 @@ export const services: Service[] = [
     summary: "Quick, reliable repair for home and office desktops.",
     intro: [
       "Office and home desktops tend to fail at the worst time. Quantum Systems repairs desktop PCs, from power-supply and motherboard faults to slow performance and Windows problems, and upgrades them so they keep running longer.",
+      "Both our shops work as a computer service center for homes and offices: bring in the CPU, or ask about on-site support for several systems.",
     ],
     includes: ["Desktop not turning on / no display", "Power-supply (SMPS) replacement", "Desktop motherboard repair", "Hard disk, SSD, RAM and graphics upgrades", "Desktop servicing and internal cleaning", "Overheating and noisy fans", "Windows installation, virus removal and drivers", "Business desktop maintenance"],
     faqs: [
+      { q: "Where is the nearest computer service center?", a: "Quantum Systems has two computer service centers in Chennai: No. 478, CTH Road, Pattabiram, and our head office in Ashok Nagar. Both repair desktops and laptops of all major brands." },
       { q: "Do you service desktops for small offices?", a: "Yes. Tell us how many systems you have and what's wrong, and we'll discuss how best to handle it. We also offer on-site support; call to check whether we cover your area." },
     ],
     related: ["laptop-ssd-ram-upgrade", "software-it-support", "printer-repair"],
@@ -233,7 +245,7 @@ export const services: Service[] = [
       "Quantum Systems repairs and services Apple MacBooks and Macs: hardware diagnosis, display and keyboard problems, battery and charging faults, logic-board issues and macOS support.",
       "We are an independent service provider, not an Apple Authorised Service Provider. Share your Mac's model and the problem, and we'll explain your options after inspection.",
     ],
-    includes: ["MacBook diagnostics", "Display, keyboard and battery problems", "Charging and power faults", "Logic-board (chip-level) diagnosis", "macOS installation and troubleshooting"],
+    includes: ["MacBook Pro and MacBook Air repair", "MacBook screen and Retina display replacement", "MacBook battery replacement", "MacBook diagnostics", "Display, keyboard and battery problems", "Charging and power faults", "Logic-board (chip-level) diagnosis", "macOS installation and troubleshooting"],
     faqs: [
       { q: "Are you an Apple Authorised Service Provider?", a: "No. Quantum Systems is an independent repair business. For warranty or AppleCare repairs, contact Apple or an authorised provider." },
       { q: "Which MacBook models do you work on?", a: "Send us the model (Apple menu → About This Mac, or the text under the laptop) and the problem, and we'll confirm." },
@@ -303,8 +315,8 @@ export const services: Service[] = [
     ],
     includes: [
       "Laptop battery replacement (model-compatible)",
-      "Laptop not charging / plugged in, not charging",
-      "Charging port (DC jack / USB-C) repair",
+      "Laptop battery not charging / plugged in, not charging",
+      "Laptop charging port repair (DC jack / USB-C)",
       "Charger / adapter testing",
       "Swollen battery: safe removal and replacement",
       "Charging-circuit (motherboard) repair",
@@ -315,6 +327,9 @@ export const services: Service[] = [
     },
     faqs: [
       { q: "Why is my laptop not charging?", a: "It can be the adapter, the cable, the charging port, the battery or the motherboard's charging circuit. We test them one by one to find which part has failed." },
+      { q: "My laptop battery is not charging. Does it need a new battery?", a: "Not always. A laptop battery that isn't charging can be worn out, but the adapter, the charging port or the charging circuit can also be the cause. We test each one first, so you only replace what has actually failed." },
+      { q: "Where can I get laptop battery replacement near me?", a: "At our Pattabiram and Ashok Nagar shops. Send your laptop's exact model on WhatsApp and we'll confirm a compatible battery before you visit." },
+      { q: "Can you repair a laptop charging port?", a: "Yes. We repair and replace loose or broken charging ports (DC jack and USB-C) and check the charging circuit behind them." },
       { q: "Can you replace my laptop battery?", a: "Send us your laptop's exact model (from the sticker underneath) on WhatsApp and we'll check compatible battery availability and give you an estimate." },
       { q: "Is a swollen battery dangerous?", a: "A swollen lithium battery shouldn't be used or charged. Switch the laptop off, don't press on the battery, and bring it in for safe replacement." },
     ],
@@ -335,9 +350,11 @@ export const services: Service[] = [
       "A stiff or broken hinge is one of the most common laptop problems. If you keep using it, it can crack the casing and damage the display cable, so a small repair becomes a screen replacement.",
       "We repair broken laptops: hinges, hinge mounts, back panels, bezels and bottom casings. We also check the display cable while the laptop is open.",
     ],
-    includes: ["Broken or stiff hinge repair", "Hinge-mount and casing crack repair", "Back panel, bezel and bottom-case replacement", "Display-cable check after hinge damage", "Broken laptop repair after a fall"],
+    includes: ["Broken laptop hinge repair (broken or stiff hinges)", "Hinge-mount and casing crack repair", "Laptop body and panel replacement: back panel, bezel and bottom case", "Broken panel repair", "Display-cable check after hinge damage", "Broken laptop repair after a fall"],
     faqs: [
       { q: "My laptop hinge is loose. Should I keep using it?", a: "Get it checked early. A failing hinge puts stress on the casing and the display cable, and the repair gets bigger if you leave it." },
+      { q: "Do you do laptop body fabrication or panel replacement?", a: "We replace damaged laptop body parts (back panel, screen bezel, palm rest and bottom case) with parts that fit your model, and repair cracked hinge mounts. Send photos and the model on WhatsApp and we'll tell you what's possible." },
+      { q: "Where can I get a broken panel repaired near me?", a: "At our Pattabiram and Ashok Nagar shops. We repair or replace broken laptop panels and casings for all major brands." },
       { q: "Can you fix a laptop that was dropped?", a: "Bring it in. We check the body, screen, storage and motherboard and tell you what's damaged before quoting." },
     ],
     related: ["laptop-screen-replacement", "laptop-repair", "laptop-keyboard-replacement"],
@@ -379,12 +396,13 @@ export const services: Service[] = [
       "Liquid on a laptop causes corrosion on the motherboard that gets worse every hour. Acting fast makes a big difference to whether the laptop can be saved.",
       "We open the laptop, clean the board, check for corroded or shorted components and repair at chip level where possible. We also replace damaged keyboards and recover your data if needed.",
     ],
-    includes: ["Liquid-damage inspection and board cleaning", "Chip-level repair of corroded components", "Keyboard replacement after spills", "Data recovery from liquid-damaged laptops"],
+    includes: ["Liquid damage / water damage laptop repair", "Liquid-damage inspection and board cleaning", "Chip-level repair of corroded components", "Keyboard replacement after spills", "Data recovery from liquid-damaged laptops"],
     signs: {
       title: "What to do right after a spill",
       items: ["Switch it off and unplug the charger immediately", "Don't try to power it on to \"check\"", "Don't use a hair dryer or keep it in rice", "Bring it to us as soon as possible"],
     },
     faqs: [
+      { q: "Do you do liquid damage laptop repair for tea, coffee and juice spills?", a: "Yes. Any liquid damage (water, tea, coffee, juice) is handled the same way: board cleaning, then chip-level repair of corroded parts. Sugary drinks corrode faster, so bring it in quickly." },
       { q: "Can a water-damaged laptop be repaired?", a: "Often, especially if it's switched off quickly and brought in early. The chances depend on the liquid, how long it sat, and whether the laptop was powered on afterwards." },
     ],
     related: ["chip-level-motherboard-repair", "laptop-keyboard-replacement", "data-recovery"],
@@ -404,8 +422,9 @@ export const services: Service[] = [
       "A laptop stuck on the loading screen, full of pop-ups, or that has become painfully slow usually needs software work, not new hardware. We reinstall or repair Windows, remove viruses and malware, install drivers, and set up the software you use.",
       "Tell us beforehand which files need to be kept. We can back them up before formatting.",
     ],
-    includes: ["Windows installation and reinstallation (formatting)", "Boot problems and blue-screen errors", "Virus and malware removal, antivirus installation", "Driver installation", "MS Office and everyday software setup", "Linux and macOS installation", "Data backup before formatting"],
+    includes: ["Laptop OS installation: Windows installation and reinstallation (formatting)", "Slow laptop speed-up service", "Boot problems and blue-screen errors", "Virus and malware removal, antivirus installation", "Driver installation", "MS Office and everyday software setup", "Linux and macOS installation", "Data backup before formatting"],
     faqs: [
+      { q: "Where can I get laptop OS installation near me?", a: "At our Pattabiram and Ashok Nagar shops. We install Windows, Linux or macOS with drivers and your everyday software, and back up your files first if you ask." },
       { q: "Will formatting delete my files?", a: "Yes, formatting erases the drive. Tell us which folders you need and we'll back them up first where possible." },
       { q: "My laptop is very slow. Do I need a new one?", a: "Not necessarily. Often a clean Windows install and an SSD upgrade make it fast again. We'll check and advise." },
     ],

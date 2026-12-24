@@ -379,9 +379,9 @@ export default function HomePage() {
       <section className="section bg-soft">
         <div className="container-x grid gap-10 lg:grid-cols-[0.8fr_1.2fr] lg:gap-16">
           <SectionHeading eyebrow="FAQ" title="Questions customers ask us" text="Can't find your answer? Call or WhatsApp. We're happy to help." />
-          <FaqList faqs={generalFaqs.slice(2, 13)} />
+          <FaqList faqs={generalFaqs.slice(2, 17)} />
         </div>
-        <JsonLd data={faqLd(generalFaqs.slice(2, 13))} />
+        <JsonLd data={faqLd(generalFaqs.slice(2, 17))} />
       </section>
 
       {/* Both shops, so the home page carries full local-business details (same @id as the branch pages). */}

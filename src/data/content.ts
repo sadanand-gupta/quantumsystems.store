@@ -120,6 +120,24 @@ export const generalFaqs = [
     q: "Do you sell laptop batteries, chargers, keyboards, RAM and SSDs?",
     a: "Yes. At our Pattabiram and Ashok Nagar shops we supply laptop batteries, chargers and adapters, keyboards and mouse, RAM and SSDs, laptop screens, and data recovery software and antivirus licences. Parts depend on your laptop's brand and exact model, so send the model number on WhatsApp and we'll confirm what is available. We can also fit the part for you.",
   },
+  // Keyword pass 24-Dec-2026 (client's keyword sheets): best laptop service center near me,
+  // laptop repair shop, computer service center, laptop technician, urgent laptop repair.
+  {
+    q: "How do I choose the best laptop service center near me?",
+    a: "Pick a laptop service center that diagnoses the fault first and gives you an estimate before any work, repairs at chip level instead of only swapping boards, uses genuine spare parts and explains the problem in plain language. Quantum Systems does all of this at its Pattabiram and Ashok Nagar shops, backed by 20 years of experience in computer troubleshooting.",
+  },
+  {
+    q: "Is Quantum Systems a laptop repair shop or a computer service center?",
+    a: "Both. Our shops are laptop repair shops and computer service centers: we repair and service laptops of every major brand, desktop computers, MacBooks and printers, and we also sell refurbished laptops and accessories.",
+  },
+  {
+    q: "Do you have experienced laptop technicians?",
+    a: "Yes. Our laptop technicians do chip-level motherboard repair using BGA rework stations and oscilloscopes, and our team has 20 years of experience in computer installation and troubleshooting.",
+  },
+  {
+    q: "Can you do an urgent laptop repair?",
+    a: "Call or WhatsApp us, tell us the repair is urgent and share the model and the problem. After diagnosis we'll tell you honestly how soon it can be done, which depends on the fault and whether the part is in stock.",
+  },
   {
     q: "Do you rent out laptops and IT equipment?",
     a: "Yes. We rent laptops, desktops, Mac devices, network switches, servers and projectors. Contact us with the quantity and dates you need.",
