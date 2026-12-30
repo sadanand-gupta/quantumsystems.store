@@ -18,8 +18,7 @@ const FOOTER_SERVICES = [
   "laptop-keyboard-replacement",
   "data-recovery",
   "desktop-repair",
-  "mac-repair",
-];
+  "mac-repair", "cctv-installation-service", "interactive-panel-service"];
 
 const company = [
   { href: "/about", label: "About Us" },

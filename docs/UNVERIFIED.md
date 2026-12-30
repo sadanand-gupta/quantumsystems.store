@@ -19,8 +19,9 @@
 | 15 | Domain | quantumsystems.store | "Subject to availability and client approval" | `NEXT_PUBLIC_SITE_URL` |
 | 17 | ~~Opening date, experience, house number~~ | January 2021; 20 years (since 2006); 83/2 | **Confirmed 12-Dec-2026** by the owner and the visiting card | `business.ts`, `locations.ts` |
 | 16 | "Certified technicians" / "certified refurbished" | Not on the site | The owner's Company Profile (10-Dec-2026) uses these words. Use only if the owner names the certification (who issued it). "Genuine spare parts" from the same profile **is** now on the site | `content.ts` (strengths) |
+| 18 | CCTV and interactive panel scope | Both branches; installation / setup and service | The user asked for both on 29-Dec-2026. Exact scope (sales, repair, areas covered) not itemised by the owner | `services.ts`, `locations.ts` |
 
-**Not shown anywhere, on purpose:** proprietor's name, GSTIN, prices, turnaround times, warranty periods, years of experience, certifications, "authorised service centre", ratings or review counts.
+**Not shown anywhere, on purpose:** proprietor's name, GSTIN, prices, turnaround times (except "same day laptop repair", which the owner confirmed on 29-Dec-2026), warranty periods, years of experience, certifications, "authorised service centre", ratings or review counts.
 
 ## Confirmed by Speedolive / client, 7-Dec-2026
 - Battery replacement, charging-port replacement, hinge repair, internal cleaning and water-damage repair are all offered.

@@ -30,3 +30,22 @@ No suggestions appeared for "hindu college" searches, or for "laptop shop" with 
 - "under 5000 / 10000 / 20000" for second-hand laptops: needs real stock and prices.
 - "open on sunday", "24 hours": the shops are closed on Sundays.
 - Competitor names: do not use them on the site.
+
+## Client keyword report, added 29-Dec-2026
+
+Source: `Laptop_Repair_Keywords_Report.xlsx` (54 keywords). 24 were already covered; these 30 were added.
+
+| Page | Keywords |
+|---|---|
+| `/services/laptop-repair` | not working, wifi not working, sound problem, hardware repair, software repair, troubleshooting service, repair specialist, repair price, affordable, low price, same day |
+| `/services/laptop-screen-replacement` | black screen problem, LCD replacement, LED screen repair, panel replacement |
+| `/services/laptop-keyboard-replacement` | keyboard not working, touchpad not working |
+| `/services/laptop-battery-charging-repair` | battery not working, adapter repair |
+| `/services/laptop-ssd-ram-upgrade` | hard disk replacement |
+| `/services/laptop-overheating-service` | maintenance service |
+| `/services/windows-installation-virus-removal` | slow performance, hanging problem, freezing issue, blue screen repair |
+| `/` (FAQ) | best laptop repair shop, trusted laptop service center, professional laptop repair |
+| `/services/laptop-repair` (cost guide) | best laptop repair service |
+| `/locations/*` (FAQ) | laptop repair open now |
+
+The owner supplied this list and confirmed (29-Dec-2026) that the shops do these services, including Wi-Fi, sound and adapter repair and same day repair. Motherboard faults and parts that must be ordered are stated as taking longer.

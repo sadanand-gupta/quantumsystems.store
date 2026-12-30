@@ -16,6 +16,7 @@ export const metadata = pageMetadata({
 
 export default function ServicesPage() {
   const repair = services.filter((s) => s.category === "repair");
+  const setup = services.filter((s) => s.category === "setup");
   const software = services.filter((s) => s.category === "software");
   return (
     <>
@@ -30,6 +31,13 @@ export default function ServicesPage() {
           <SectionHeading eyebrow="Repair & servicing" title="Hardware repair" />
           <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
             {repair.map((s) => <ImageCard key={s.slug} title={s.name} text={s.summary} href={`/services/${s.slug}`} image={s.image} />)}
+          </div>
+
+          <div className="mt-20">
+            <SectionHeading eyebrow="Security & classrooms" title="CCTV and interactive panels" text="Set up and serviced from both our branches." />
+            <div className="mt-8 grid gap-6 sm:grid-cols-2">
+              {setup.map((s) => <ImageCard key={s.slug} title={s.name} text={s.summary} href={`/services/${s.slug}`} image={s.image} />)}
+            </div>
           </div>
 
           <div className="mt-20">

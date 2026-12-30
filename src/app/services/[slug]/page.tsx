@@ -68,8 +68,8 @@ export default async function ServicePage({ params }: Props) {
             )}
             <h2>How it works</h2>
             <p>
-              Call or WhatsApp us with your device model and the problem, or walk in at our <Link href="/locations/ashok-nagar">Ashok Nagar</Link> or{" "}
-              <Link href="/locations/pattabiram">Pattabiram</Link> shop. We inspect the device, explain the fault and give you an estimate, and work starts only after you approve it.
+              {s.shareText ? "Call or WhatsApp us with what you need" : "Call or WhatsApp us with your device model and the problem"}, or walk in at our <Link href="/locations/ashok-nagar">Ashok Nagar</Link> or{" "}
+              <Link href="/locations/pattabiram">Pattabiram</Link> shop. {s.shareText ? "We understand the requirement or check the fault" : "We inspect the device, explain the fault"} and give you an estimate, and work starts only after you approve it.
             </p>
             {s.guides?.map((g) => (
               <div key={g.title}>
@@ -96,7 +96,7 @@ export default async function ServicePage({ params }: Props) {
               )}
               <div className="p-6">
                 <h2 className="text-lg">Get help with {s.navLabel.toLowerCase()}</h2>
-                <p className="mt-2 text-sm text-muted">Share your device model and a photo of the problem for quicker guidance.</p>
+                <p className="mt-2 text-sm text-muted">{s.shareText ?? "Share your device model and a photo of the problem for quicker guidance."}</p>
                 <div className="mt-5 grid gap-2.5">
                   <ContactLink kind="whatsapp" href={whatsappLink(msg)} label={`WhatsApp aside (${s.slug})`} className={cx(btn.base, btn.whatsapp)}>
                     <WhatsAppIcon className="h-4.5 w-4.5" /> WhatsApp us

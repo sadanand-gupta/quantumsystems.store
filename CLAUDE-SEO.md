@@ -67,6 +67,8 @@ Added for common searches (7-Dec-2026):
 
 | URL | Primary theme | Secondary themes |
 |-----|---------------|------------------|
+| `/services/cctv-installation-service` | CCTV installation & service Chennai | CCTV camera not working (no brand names, client's instruction 29-Dec-2026) |
+| `/services/interactive-panel-service` | interactive panel setup & service Chennai | smart board for schools (no brand names) |
 | `/services/laptop-battery-charging-repair` | laptop battery replacement Chennai | laptop not charging, plugged in not charging, charging port repair, swollen battery |
 | `/services/laptop-hinge-body-repair` | laptop hinge repair Chennai | broken laptop repair, laptop body / panel replacement |
 | `/services/laptop-overheating-service` | laptop overheating repair | laptop fan noise, laptop servicing / cleaning, laptop shutting down |

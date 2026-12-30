@@ -124,19 +124,19 @@ export const generalFaqs = [
   // laptop repair shop, computer service center, laptop technician, urgent laptop repair.
   {
     q: "How do I choose the best laptop service center near me?",
-    a: "Pick a laptop service center that diagnoses the fault first and gives you an estimate before any work, repairs at chip level instead of only swapping boards, uses genuine spare parts and explains the problem in plain language. Quantum Systems does all of this at its Pattabiram and Ashok Nagar shops, backed by 20 years of experience in computer troubleshooting.",
+    a: "Pick a laptop service center that diagnoses the fault first and gives you an estimate before any work, repairs at chip level instead of only swapping boards, uses genuine spare parts and explains the problem in plain language. These are also good signs of a trusted laptop service center. Quantum Systems does all of this at its Pattabiram and Ashok Nagar shops, backed by 20 years of experience in computer troubleshooting.",
   },
   {
     q: "Is Quantum Systems a laptop repair shop or a computer service center?",
-    a: "Both. Our shops are laptop repair shops and computer service centers: we repair and service laptops of every major brand, desktop computers, MacBooks and printers, and we also sell refurbished laptops and accessories.",
+    a: "Both. People looking for the best laptop repair shop often need more than one thing, so our shops are laptop repair shops and computer service centers: we repair and service laptops of every major brand, desktop computers, MacBooks and printers, and we also sell refurbished laptops and accessories.",
   },
   {
     q: "Do you have experienced laptop technicians?",
-    a: "Yes. Our laptop technicians do chip-level motherboard repair using BGA rework stations and oscilloscopes, and our team has 20 years of experience in computer installation and troubleshooting.",
+    a: "Yes. For professional laptop repair you need people who can find the fault as well as change parts. Our laptop technicians do chip-level motherboard repair using BGA rework stations and oscilloscopes, and our team has 20 years of experience in computer installation and troubleshooting.",
   },
   {
     q: "Can you do an urgent laptop repair?",
-    a: "Call or WhatsApp us, tell us the repair is urgent and share the model and the problem. After diagnosis we'll tell you honestly how soon it can be done, which depends on the fault and whether the part is in stock.",
+    a: "Yes, we do urgent and same day laptop repair. Call or WhatsApp us with the model and the problem. Motherboard faults, or a part that has to be ordered, can take longer; we'll tell you after diagnosis.",
   },
   {
     q: "Do you rent out laptops and IT equipment?",
@@ -176,7 +176,7 @@ export const repairCostFactors: Guide = {
   paragraphs: [
     "The cost depends on what's actually wrong, which is why we don't publish fixed prices. The main factors are the fault itself, the part needed and its price for your exact model (screens differ by size, resolution and touch; batteries and keyboards differ by model), and whether a motherboard fault can be fixed at chip level or needs a replacement board.",
     "Liquid damage depends on how far the liquid reached. Apple MacBook parts generally cost more than parts for most Windows laptops. If your files need to be backed up or recovered first, that is extra work.",
-    "Quantum Systems inspects the laptop, explains the fault in plain language and gives you an estimate. Work starts only after you approve it, and we use genuine spare parts.",
+    "Quantum Systems inspects the laptop, explains the fault in plain language and gives you an estimate. Work starts only after you approve it, and we use genuine spare parts. When you compare shops, the best laptop repair service is not always the lowest quote: ask what is being repaired and which part is used.",
   ],
 };
 

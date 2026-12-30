@@ -28,6 +28,9 @@ export const gallery: GalleryItem[] = [
   { src: "/images/services/desktop-rental.webp", alt: "Desktop computer available on rent", label: "Desktop rental", href: "/rentals" },
   { src: "/images/services/mac-rental.webp", alt: "MacBook Pro laptops available on rent", label: "MacBook & iMac rental", href: "/rentals" },
   { src: "/images/services/network-rental.webp", alt: "Network switch with cables", label: "Network switch & server rental", href: "/rentals" },
+  { src: "/images/services/cctv-camera.webp", alt: "CCTV camera mounted on an outside wall", label: "CCTV installation & service", href: "/services/cctv-installation-service" },
+  { src: "/images/services/interactive-panel.webp", alt: "Illustration of an interactive panel on a stand showing a graph and charts", label: "Interactive panels", href: "/services/interactive-panel-service" },
+  { src: "/images/services/cctv-dome.webp", alt: "Dome CCTV camera close up", label: "CCTV cameras", href: "/services/cctv-installation-service" },
 ];
 
 const pick = (...srcs: string[]): Slide[] =>
@@ -39,13 +42,14 @@ const pick = (...srcs: string[]): Slide[] =>
 /** Home hero slider. Slide 1 is the LCP image (same as the old static hero). */
 export const heroSlides: Slide[] = [
   { src: "/images/business/laptops-hero.webp", alt: "Laptops serviced and sold at Quantum Systems", caption: "Laptop sales & service, all brands", href: "/services" },
-  ...pick("chip-level-repair", "refurbished-laptops", "mac-repair", "laptop-rental"),
+  ...pick("chip-level-repair", "refurbished-laptops", "mac-repair", "laptop-rental", "cctv-camera", "interactive-panel"),
 ];
 
 /** Per-service image sets (service page sidebar). Services not listed show their single image. */
 export const serviceGalleries: Record<string, Slide[]> = {
   "software-it-support": pick("operating-systems", "antivirus", "ms-office", "adobe", "nas-server"),
   "windows-installation-virus-removal": pick("operating-systems", "antivirus", "ms-office"),
+  "cctv-installation-service": pick("cctv-camera", "cctv-dome"),
   "data-recovery": pick("nas-server", "desktop-repair", "laptop-repair"),
 };
 

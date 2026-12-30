@@ -69,6 +69,8 @@ Add each one under Computer repair service, with its description.
 | Windows Installation & Virus Removal | OS installation, formatting, virus removal, drivers, MS Office and slow-laptop fixes. |
 | Second-Hand & Refurbished Laptop Sales | Refurbished, second-hand and new laptops. Stock changes often, so message us your budget and what you'll use it for. |
 | Laptop & IT Equipment Rental | Laptops, desktops, Mac devices, servers, network switches and projectors on rent. |
+| CCTV Camera Installation & Service | CCTV cameras set up and serviced for homes, shops, offices and schools. |
+| Interactive Panel Setup & Service | Interactive panels (smart boards) set up and serviced for classrooms and offices. |
 
 ## First new post
 

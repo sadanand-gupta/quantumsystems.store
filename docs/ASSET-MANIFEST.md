@@ -23,6 +23,9 @@ All originals are in `_source/original-images/`, downloaded 7-Dec-2026 from `htt
 | services/network-rental.webp | network-switch-with-cables.jpg | Network switch | Rentals | Stock-style |
 | services/mac-rental.webp | rental_apple-removebg-preview.png | Apple devices | Rentals | Stock-style |
 | services/projector-rental.webp | projector.png | Projector | Rentals | Stock-style |
+| services/cctv-camera.webp | none: CC0 photo, rawpixel.com/image/5906961 (29-Dec-2026) | CCTV camera on a wall, no brand visible | CCTV page, home cards and sliders | Stock, free for commercial use. Replace with the owner's photo |
+| services/cctv-dome.webp | none: CC0 photo by joncutrer, flickr.com/photos/47121680@N00/52587633352 | Dome camera, no brand visible | CCTV page slider, home strip | Stock, free for commercial use |
+| services/interactive-panel.webp | none: drawn for this site (interactive-panel.svg) | Interactive panel illustration | Interactive panel page, home cards and sliders | Illustration. Replace with the owner's photo |
 | accessories/*.svg (6 files: battery, charger, keyboard, ram, screen, software) | none: drawn for this site (21-Dec-2026) | Illustrations of laptop accessories | Home accessories strip | Illustrations, not product photos. Replace with real shop photos when sent |
 | clients/*.webp (10 files) | 1 .client.png … 10 . client.png on the old site, kept as `client-<name>.*` in `_source/original-images/` | Client logos (Lucas TVS, Unislink, Rajalakshmi School of Business, SIBAS Ultrasonics, Great Lakes Institute of Management, Crystal Delta, Aravind Laboratories, Amshuhu iTech Solution, Geekayvee Hydraulics, GrowSmart) | Home "Our Clients" strip | Logos belong to their owners; names read from the logos. Confirm permission (UNVERIFIED #9) |
 

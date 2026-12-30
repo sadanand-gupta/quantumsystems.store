@@ -35,8 +35,8 @@ export const metadata = pageMetadata({
 });
 
 const strengthIcons = [Cpu, Receipt, Layers, Wrench, Store, ShieldCheck];
-/** Bento: [feature 2×2] + 4 singles, then [wide refurbished] + 2 singles. Indexes into serviceCategories. */
-const BENTO_ORDER = [0, 2, 1, 3, 5, 4, 6, 7];
+/** Bento: [feature 2×2] + 4 singles, then [wide refurbished] + 2 singles, then 2 wide. Indexes into serviceCategories. */
+const BENTO_ORDER = [0, 2, 1, 3, 5, 4, 6, 7, 8, 9];
 const POPULAR = ["laptop-screen-replacement", "laptop-battery-charging-repair", "laptop-keyboard-replacement", "laptop-hinge-body-repair", "laptop-overheating-service", "laptop-water-damage-repair", "laptop-ssd-ram-upgrade", "windows-installation-virus-removal", "data-recovery"];
 const popular = POPULAR.map((s) => services.find((x) => x.slug === s)).filter((x): x is NonNullable<typeof x> => Boolean(x));
 
@@ -188,7 +188,7 @@ export default function HomePage() {
           <div className="mt-12 grid gap-5 sm:grid-cols-2 lg:grid-flow-dense lg:grid-cols-4">
             {BENTO_ORDER.map((idx) => serviceCategories[idx]).map((c, i) => {
               const feature = i === 0;
-              const wide = i === 5;
+              const wide = i === 5 || i >= 8;
               return (
                 <Link
                   key={c.href}

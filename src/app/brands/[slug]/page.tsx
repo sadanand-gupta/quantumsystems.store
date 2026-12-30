@@ -64,7 +64,7 @@ export default async function BrandPage({ params }: Props) {
     },
     ...(b.faqs ?? []),
   ];
-  const svc = services.filter((s) => s.slug !== "printer-repair" && s.slug !== "desktop-repair" && (b.slug === "macbook-repair" || s.slug !== "mac-repair"));
+  const svc = services.filter((s) => s.category !== "setup" && s.slug !== "printer-repair" && s.slug !== "desktop-repair" && (b.slug === "macbook-repair" || s.slug !== "mac-repair"));
 
   return (
     <>
